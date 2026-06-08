@@ -1,0 +1,28 @@
+{
+  "cities": [
+    {
+      "cityName": "Mumbai",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-27T14:52:22.436Z",
+      "notes": "Majja Aaya",
+      "position": {
+        "lat": "19.01631860341969",
+        "lng": "72.90527343750001"
+      },
+      "id": 98443198
+    },
+    {
+      "cityName": "Surat",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2026-05-27T14:54:25.572Z",
+      "notes": "Enjoyed\n",
+      "position": {
+        "lat": "21.225134355472658",
+        "lng": "72.86132812500001"
+      },
+      "id": 98443199
+    }
+  ]
+}
